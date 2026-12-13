@@ -35,7 +35,7 @@ Build and evidence the Healthcare Intelligence Platform teaching RAG service.
 
 ### Q5. What is not in progress here?
 
-Segment 2 Governed demo, Segment 3 Operational evaluation, Segment 4 Domain transfer.
+Segments 3 and 4. The governed claim beside `/ask` is already in the platform (ADR 0012). It is not in this folder.
 
 ### Q6. Is this clinically validated?
 
@@ -143,7 +143,7 @@ Outside these repositories. Papers are not copied into the platform.
 
 ### Q10. What is the honesty rule?
 
-Do not claim Segment 2–4 work from this folder. Say what is not in progress.
+Do not claim Segment 3 or 4 from this folder. The governed claim is platform work (ADR 0012), not a bridge feature. Say that Segments 3 and 4 are not started.
 
 ---
 
@@ -217,9 +217,9 @@ No. Segment 1 is the teaching retrieval platform and the siblings in the table a
 
 Status and tasks; keep synced from git evidence.
 
-### Q7. Link to Governed demo?
+### Q7. Where is the governed claim?
 
-Next segment after foundation; backlog.
+In the platform, beside `/ask`, under ADR 0012. A missing source span is refused and stored. A human yes/no is required before approval. This folder does not implement it.
 
 ### Q8. Link to Domain transfer?
 

@@ -15,9 +15,13 @@ These stay separate. None of them import the others.
 | [finetune-model-lab](https://github.com/ai-xps/finetune-model-lab) | Policy LoRA / QLoRA: when to answer, abstain, or refuse. Facts stay in the platform. |
 | [ai-ds-learning](https://github.com/ai-xps/ai-ds-learning) | Why evaluation floors are chosen on a development split and scored on held-out data. |
 
+## Where Segment 2 lives
+
+The governed claim is in the platform, not in this repository. ADR 0012 records it: a human yes/no beside `/ask`, and a stored refusal when the source span is missing. It is not a second application, and it is not for patient care.
+
 ## Not in progress
 
-Segment 2, Governed demo. Segment 3, Operational evaluation. Segment 4, Domain transfer.
+Segment 3, Operational evaluation. Segment 4, Domain transfer.
 
 ## Explainer
 
