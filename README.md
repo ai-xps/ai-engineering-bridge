@@ -23,6 +23,10 @@ The governed claim is in the platform, not in this repository. ADR 0012 records 
 
 Segment 3, Operational evaluation. Segment 4, Domain transfer.
 
+## Later, not a segment
+
+[predictivemodelling-mlops](https://github.com/ai-xps/predictivemodelling-mlops) holds a deferred specification for one classical model lifecycle. It is not Segment 3 or Segment 4. No model has been trained there.
+
 ## Explainer
 
 Fifty questions for a walkthrough: [EXPLAINER_QA.md](EXPLAINER_QA.md).
