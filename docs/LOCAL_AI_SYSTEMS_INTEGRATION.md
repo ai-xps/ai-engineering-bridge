@@ -136,3 +136,19 @@ The portfolio integration is valid only when:
 - [Qdrant](https://github.com/qdrant/qdrant) — vector search and metadata filters where a separate service is justified.
 
 These projects are inspiration and design references, not dependencies to install automatically. Audit current releases, licence, maintenance, security and operational fit before adoption.
+
+
+## Expanded LM Studio / Ollama constellation and 100-scenario evaluation — 25 December 2026
+
+The inference workstream now owns a broader candidate catalogue and role model:
+- [LM Studio and Ollama catalogue plus 24 candidate roles](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/LOCAL_MODEL_CATALOGUE_AND_CONSTELLATION.md).
+- [100 enterprise scenarios with forecast efficacy/effectiveness hypotheses](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/100_ENTERPRISE_SCENARIOS.md).
+- [96-hour model constellation test campaign](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/96_HOUR_MODEL_CONSTELLATION_TEST_CAMPAIGN.md).
+- [24-role design-only registry](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/research/model_constellation_registry.yaml).
+- [Read-only local model inventory utility](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/scripts/discover_local_model_runtimes.py).
+
+The 24 roles expand the original five anchor profiles across routing, classification, structured extraction, general/deep reasoning, independent critique, coding, SQL, visual/video analysis, embeddings, retrieval/reranking, multilingual processing, graph extraction, planning and tool calling.
+
+The 100 scenario scores are explicitly forecast hypotheses. The four-day campaign is a planned staged protocol, not an active remote process. Model families, public catalogue entries, installed local artefacts, loaded runtime state, smoke-tested capability and approved production roles are six different states and must remain distinct.
+
+Portfolio project integrations should be proposed only when a scenario demonstrates a concrete quality, cost, privacy or operational benefit. Do not create an adapter in every repository merely because a role exists in the registry.
