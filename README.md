@@ -13,3 +13,22 @@ Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md). Longer explanation: [EX
 ## Public repositories
 
 The AI-XPS portfolio is synthetic/non-clinical teaching work unless a repository explicitly documents otherwise. Never infer clinical validation, patient-care suitability, a real AWS deployment, cross-hardware performance or model-backed reliability from project plans, code presence or mocked results alone.
+
+
+## Local AI systems integration
+
+The [Local AI Systems Integration Contract](docs/LOCAL_AI_SYSTEMS_INTEGRATION.md) maps the M5 Max local-AI programme to the existing AI-XPS repositories, defining model/workflow ownership, security boundaries, evaluation, economics and GitHub/Notion synchronisation.
+
+The detailed model/runtime research lives in [ai-xps/llm-inference-benchmark](https://github.com/ai-xps/llm-inference-benchmark), including the [enterprise local AI playbook](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/M5_MAX_ENTERPRISE_LOCAL_AI_PLAYBOOK.md) and [Cursor master prompt](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/prompts/CURSOR_MASTER_PROMPT_M5_MAX_ENTERPRISE_LOCAL_AI.md). This bridge remains a portfolio map, not a second AI platform.
+
+
+## Expanded local model constellation and scenarios
+
+The inference benchmark now includes a current LM Studio/Ollama model catalogue, 24 candidate roles, a 100-scenario evaluation matrix and a four-day local testing plan. The Bridge's role is to coordinate responsibility and standards; it does not turn these candidates into deployed portfolio dependencies.
+
+- [Model catalogue and 24-role constellation](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/LOCAL_MODEL_CATALOGUE_AND_CONSTELLATION.md)
+- [100 enterprise scenarios](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/100_ENTERPRISE_SCENARIOS.md)
+- [96-hour test campaign](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/96_HOUR_MODEL_CONSTELLATION_TEST_CAMPAIGN.md)
+- [Read-only local inventory utility](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/scripts/discover_local_model_runtimes.py)
+
+Forecast scenario scores are hypotheses until measured. Installed inventory, model-backed success, security and economics must be verified independently.
