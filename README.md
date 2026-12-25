@@ -8,6 +8,8 @@ The platform is a teaching retrieval service over fictional Northmere documents.
 
 The coordinated portfolio centres on EvidenceOps + HIP + CTKG, independently assured by the Agent Reliability Benchmark and complemented by the cross-platform LLM Inference Benchmark. Supporting projects remain separate and are not all presented as production-ready applications.
 
+Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md). Longer explanation: [EXPLAINER_QA.md](EXPLAINER_QA.md).
+
 ## Public repositories
 
 The AI-XPS portfolio is synthetic/non-clinical teaching work unless a repository explicitly documents otherwise. Never infer clinical validation, patient-care suitability, a real AWS deployment, cross-hardware performance or model-backed reliability from project plans, code presence or mocked results alone.
