@@ -13,3 +13,10 @@ Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md). Longer explanation: [EX
 ## Public repositories
 
 The AI-XPS portfolio is synthetic/non-clinical teaching work unless a repository explicitly documents otherwise. Never infer clinical validation, patient-care suitability, a real AWS deployment, cross-hardware performance or model-backed reliability from project plans, code presence or mocked results alone.
+
+
+## Local AI systems integration
+
+The [Local AI Systems Integration Contract](docs/LOCAL_AI_SYSTEMS_INTEGRATION.md) maps the M5 Max local-AI programme to the existing AI-XPS repositories, defining model/workflow ownership, security boundaries, evaluation, economics and GitHub/Notion synchronisation.
+
+The detailed model/runtime research lives in [ai-xps/llm-inference-benchmark](https://github.com/ai-xps/llm-inference-benchmark), including the [enterprise local AI playbook](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/docs/M5_MAX_ENTERPRISE_LOCAL_AI_PLAYBOOK.md) and [Cursor master prompt](https://github.com/ai-xps/llm-inference-benchmark/blob/research/m5-max-capacity-lab/prompts/CURSOR_MASTER_PROMPT_M5_MAX_ENTERPRISE_LOCAL_AI.md). This bridge remains a portfolio map, not a second AI platform.
