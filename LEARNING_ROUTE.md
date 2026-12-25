@@ -33,6 +33,7 @@ Trade-off: retrieve skips `/ask` weak-support floors so citation consumers can i
 ## Days 7–8 — Inference measurement
 
 - Preserve historical Apple 10-run JSONL.
+- Read the 25 December 2026 Apple 30-run completion tables in the inference RESULTS page.
 - Explain TTFT, decode throughput, context length, and why MLX 4-bit is not bitsandbytes NF4.
 - CUDA 30-run, ROCm, and vLLM stay unclaimed until those hosts actually run.
 
