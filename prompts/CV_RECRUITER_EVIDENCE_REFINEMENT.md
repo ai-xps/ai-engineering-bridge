@@ -1,6 +1,6 @@
 # Cursor execution prompt — CV and recruiter evidence refinement
 
-Treat this as a coordinated, evidence-led refinement of the existing AI-XPS portfolio and two-page AI Engineering CV. The current CV has already generated interviews. Preserve its successful positioning; do not redesign wholesale or infer failure from slow holiday-period responses.
+Treat this as a coordinated, evidence-led refinement of the existing AI-XPS portfolio and two-page AI Engineering CV. The current CV has **not yet generated any interviews**; no interview invitations or responses have been received. Do not imply otherwise. The holiday period may contribute to slower responses, but this is unconfirmed. Improve application-to-interview conversion through evidence, role alignment and reviewer clarity without assuming the CV alone explains outcomes.
 
 ## Non-negotiable outcome
 - Keep the CV single-column, ATS-readable and no longer than two pages.
@@ -18,10 +18,10 @@ Inspect the current default branch of each repository, record HEAD and verify pu
 Audit actual runtime before editing. Where implemented and tested, explain: FastAPI task lifecycle → deterministic LangGraph supervisor → bounded role workers → deny-by-default typed tool gateway → HIP/CTKG HTTP integrations → deterministic policy and verification → durable PostgreSQL review checkpoints → human pause/resume and auditable outcome. Explain why control remains deterministic, why tools are allowlisted/schema-validated, and how idempotency and persistence support recovery. Separate mock, genuine native-model, Hermes and blocked modes.
 
 ### P2 — Human-review and recovery tests
-Verify process restart while paused, durable decision persistence, duplicate submissions/decisions, concurrent reviewers, task isolation, request-more-information semantics, budget continuity and resume failure. Preserve reviewer identity, rationale, timestamps and audit history.
+Verify process restart while paused, durable decision persistence, duplicate submissions/decisions, concurrent reviewers, task isolation, request-more-information semantics, budget continuity and resume failure.
 
 ### P3 — Security and observability
-Verify structured/correlated logs and traces, redaction, latency/error metrics, health/readiness, rate limits, prompt injection in retrieved content, malicious tool outputs, malformed schemas, forged citations, permission bypass, timeouts/retries, outages and database recovery. Add only justified controls and tests.
+Verify structured/correlated logs and traces, redaction, latency/error metrics, health/readiness, rate limits, prompt injection in retrieved content, malicious tool outputs, malformed schemas, forged citations, permission bypass, timeouts/retries, outages and database recovery.
 
 ### P4 — Independent evaluation
 Reuse Agent Reliability Benchmark; do not create a duplicate harness. Keep offline, native-model, Hermes, HIP MCP and EvidenceOps HTTP scoreboards separate. Freeze scenarios/splits; report denominators, exclusions, variance, failures and blocked cases. Never tune on held-out labels.
@@ -60,3 +60,6 @@ Prepare a costed least-privilege deployment path, identity/OIDC, secrets, networ
 
 ## Definition of done
 All CV project links work; each flagship has a concise reviewer route; architecture and ownership claims map to source and tests; evaluation evidence and limitations are current; Notion and GitHub agree; and a technical interviewer can reproduce a bounded demo and understand failure modes. Do not claim completion for inaccessible repositories or unrun checks.
+
+## Application feedback loop
+Maintain an application log by role family, CV version, date, source, role fit, salary/location fit, response and outcome. Assess conversion only across a meaningful sample. Do not attribute non-response to the CV alone or assume holiday timing is the sole explanation.
