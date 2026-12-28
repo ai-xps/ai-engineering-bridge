@@ -6,6 +6,8 @@ The platform is a teaching retrieval service over fictional Northmere documents.
 
 **Portfolio and career-review index:** [PORTFOLIO_CAPABILITY_MAP.md](PORTFOLIO_CAPABILITY_MAP.md) maps the AI-XPS repositories to the capabilities they demonstrate, the evidence reviewers can inspect, and the boundaries on CV claims. It is a dated navigation and positioning aid; repository code, raw results, tests and Git history remain authoritative.
 
+**CV reviewer evidence map:** [CV_REVIEWER_EVIDENCE_MAP.md](CV_REVIEWER_EVIDENCE_MAP.md) links the strongest CV claims directly to flagship walkthroughs and explains how reviewers should distinguish implemented, tested, measured, CI-verified and deployed evidence.
+
 The coordinated portfolio centres on EvidenceOps + HIP + CTKG, independently assured by the Agent Reliability Benchmark and complemented by the cross-platform LLM Inference Benchmark. Supporting projects remain separate and are not all presented as production-ready applications.
 
 Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md). Longer explanation: [EXPLAINER_QA.md](EXPLAINER_QA.md).
