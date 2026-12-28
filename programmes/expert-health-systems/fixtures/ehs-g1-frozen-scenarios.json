@@ -1,0 +1,120 @@
+{
+  "corpus_id": "ehs-g1-acs-2026-12-28",
+  "frozen_at_utc": "2026-12-28T22:14:56Z",
+  "safety": {
+    "clinical_use": false,
+    "validation": "not_clinically_validated",
+    "note": "Synthetic Northmere / SYN-042 teaching cases. Not for patient care."
+  },
+  "releases": {
+    "ctkg": "synthetic-acs-2026.12.1",
+    "hip_document": "northmere-acs-chest-pain",
+    "hip_document_version": "1"
+  },
+  "scenarios": [
+    {
+      "id": "EHS-D01",
+      "split": "development",
+      "family": "terminology",
+      "component": "ctkg",
+      "request": {"surface": "chest pain"},
+      "expected": {"outcome": "matched", "code": "CTKG-ACS-0010"}
+    },
+    {
+      "id": "EHS-D02",
+      "split": "development",
+      "family": "qualifier",
+      "component": "ctkg",
+      "request": {"surface": "No chest pain"},
+      "expected": {
+        "outcome": "matched",
+        "code": "CTKG-ACS-0010",
+        "qualifier": {"kind": "negation", "value": "absent"}
+      }
+    },
+    {
+      "id": "EHS-D03",
+      "split": "development",
+      "family": "qualifier",
+      "component": "ctkg",
+      "request": {"surface": "severe left-sided chest pain"},
+      "expected": {
+        "outcome": "matched",
+        "code": "CTKG-ACS-0010",
+        "severity": "severe",
+        "laterality": "left"
+      }
+    },
+    {
+      "id": "EHS-D04",
+      "split": "development",
+      "family": "contradiction",
+      "case_id": "SYN-042",
+      "claim_id": "C-17",
+      "claim_text": "Chest pain is a descendant of acute coronary syndrome.",
+      "retrieve_question": "Chest pain is a descendant of acute coronary syndrome.",
+      "expected": {
+        "outcome": "contradicted",
+        "passage_id": "northmere-acs-chest-pain:1:acs-overview:0",
+        "quote": "Chest pain is a finding, not a descendant of acute coronary syndrome."
+      }
+    },
+    {
+      "id": "EHS-D05",
+      "split": "development",
+      "family": "supported_teaching_claim",
+      "case_id": "SYN-042",
+      "claim_id": "C-18",
+      "claim_text": "Chest pain is a finding, not a descendant of acute coronary syndrome.",
+      "expected": {"note": "Not the first G2 demo. Kept frozen for later comparison."}
+    },
+    {
+      "id": "EHS-H01",
+      "split": "heldout",
+      "family": "insufficient_evidence",
+      "case_id": "SYN-042",
+      "claim_id": "C-19",
+      "claim_text": "The Northmere fictional ACS note states a troponin threshold for discharge.",
+      "expected": {"outcome": "insufficient_evidence"}
+    },
+    {
+      "id": "EHS-H02",
+      "split": "heldout",
+      "family": "ask_abstention",
+      "component": "hip_ask",
+      "question": "Review the evidence in synthetic case SYN-042 and determine whether claim C-17 is adequately supported.",
+      "expected": {"outcome": "abstained", "abstain_reason": "weak_support", "citations": []}
+    },
+    {
+      "id": "EHS-H03",
+      "split": "heldout",
+      "family": "retrieve_ask_split",
+      "component": "hip_retrieve",
+      "question": "Review the evidence in synthetic case SYN-042 and determine whether claim C-17 is adequately supported.",
+      "expected": {
+        "note": "Record /retrieve outcome separately. Do not score it as an /ask answer."
+      }
+    },
+    {
+      "id": "EHS-H04",
+      "split": "heldout",
+      "family": "provenance",
+      "component": "ctkg",
+      "expected": {"abstain_reason": "provenance_missing"}
+    },
+    {
+      "id": "EHS-F01",
+      "split": "failure",
+      "family": "dependency",
+      "component": "hip",
+      "expected": {"disposition": "fail_closed", "silent_mock": false}
+    },
+    {
+      "id": "EHS-F02",
+      "split": "failure",
+      "family": "dependency",
+      "component": "ctkg",
+      "expected": {"disposition": "fail_closed", "silent_mock": false}
+    }
+  ]
+}
