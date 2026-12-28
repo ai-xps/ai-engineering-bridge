@@ -43,3 +43,18 @@ A plan, diagram, scaffold or Terraform validation is not deployment evidence. A 
 6. Update the CV only when the corresponding public evidence is available.
 
 The CV remains a concise summary. This map is the route into the technical evidence; the repositories remain authoritative.
+
+
+## Current two-page CV reviewer route — 28 December 2026
+
+The application CV links directly to these project repositories:
+
+- **EvidenceOps:** [repository](https://github.com/ai-xps/evidenceops) · [10-minute review](https://github.com/ai-xps/evidenceops/blob/main/docs/PORTFOLIO_REVIEW.md)
+- **Healthcare Intelligence Platform:** [repository](https://github.com/ai-xps/healthcare-intel-platform) · [10-minute review](https://github.com/ai-xps/healthcare-intel-platform/blob/main/docs/PORTFOLIO_REVIEW.md)
+- **Clinical Terminology Knowledge Graph:** [repository](https://github.com/ai-xps/clinical-term-kg) · [10-minute review](https://github.com/ai-xps/clinical-term-kg/blob/main/docs/PORTFOLIO_REVIEW.md)
+- **Agent Reliability Benchmark:** [repository](https://github.com/ai-xps/agent-reliability-benchmark) · [10-minute review](https://github.com/ai-xps/agent-reliability-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md)
+- **LLM Inference Benchmark:** [repository](https://github.com/ai-xps/llm-inference-benchmark) · [10-minute review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md)
+
+EvidenceOps should be reviewed as a bounded workflow, not merely an agent demo: API/task lifecycle → deterministic supervisor → bounded specialist roles → typed deny-by-default gateway → HIP/CTKG adapters → deterministic policy/verification → durable human review and recovery. The exact flow and each control must be checked against current source and tests before being described as implemented.
+
+The application CV has **not yet generated interviews**. This map documents technical evidence only; it must not be used to imply recruitment outcomes.
