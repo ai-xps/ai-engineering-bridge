@@ -63,3 +63,33 @@ All CV project links work; each flagship has a concise reviewer route; architect
 
 ## Application feedback loop
 Maintain an application log by role family, CV version, date, source, role fit, salary/location fit, response and outcome. Assess conversion only across a meaningful sample. Do not attribute non-response to the CV alone or assume holiday timing is the sole explanation.
+
+## 28 December 2026 — execution addendum
+
+Recruitment status: the CV has generated no interviews to date. Do not claim interview conversion or infer that holiday-period silence proves the CV has failed. Improve application-to-interview conversion through clearer impact, targeted role fit, working project links and verifiable reviewer evidence.
+
+### Two-page CV acceptance criteria
+- Single-column, ATS-readable, exactly two pages.
+- Direct links on flagship project names plus one AI Engineering Bridge portfolio-map link.
+- Explain architecture decisions and control boundaries rather than listing frameworks.
+- Use precise ownership verbs only where supported by source, Git history, tests and authored artefacts.
+- Keep Kainos NHS 111 DUEC work research-stage and subject to clinical review; no clinical validation or deployment claims.
+- Keep independent portfolio work clearly synthetic/non-clinical and separate from employer/NHS work.
+
+### Reviewer journey
+Start at the AI Engineering Bridge portfolio capability map, then the 10-minute review pages for EvidenceOps, HIP, CTKG, Agent Reliability Benchmark and LLM Inference Benchmark. Verify public access, default branch, current HEAD, README, setup, tests, CI, architecture and limitations before linking a claim.
+
+### Execution priority
+1. P0: verify CV links and reviewer walkthroughs; record HEAD SHAs and CI evidence.
+2. P1: finish EvidenceOps durable human review, restart/resume, idempotency, concurrent-reviewer and task-isolation evidence.
+3. P2: security and observability tests, including prompt injection, malicious tool output, forged citations, permission bypass, timeouts, retries and database recovery.
+4. P3: extend the existing Agent Reliability Benchmark; preserve separate offline, native-model, Hermes, HIP MCP and EvidenceOps HTTP scoreboards and denominators.
+5. P4: close HIP citation-precision gap and preserve CTKG provenance, schema and abstention boundaries.
+6. P5: preserve Apple inference measurements; complete non-Apple tracks only on actual available hardware.
+7. P6: prepare least-privilege deployment, telemetry, rollback, cost cap and teardown. No AWS apply, paid API, cloud GPU or spend without explicit approval.
+
+### Evidence gates
+Separate implemented, tested, CI-verified, measured, model-backed, hardware-validated, deployed, operationally exercised and blocked. Mock results are not model reliability. Synthetic evidence is not clinical validation. Code or Terraform presence is not deployment. Record commands, raw results, test denominators, exclusions, commit SHAs and limitations.
+
+### Cursor working protocol
+Inspect repository status, branch, HEAD, remotes, dirty and untracked files before edits. Preserve user work. Audit runtime rather than relying on diagrams. Make the smallest complete increment, run focused tests, inspect the diff, update docs and Notion, and report exact evidence. Never force-push, reset, bypass branch protection, merge or release without approval.
