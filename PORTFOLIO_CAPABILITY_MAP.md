@@ -22,6 +22,8 @@ Supporting repositories demonstrate deeper specialisms without becoming competin
 
 The differentiator is not the use of a particular framework or the number of agents. It is the evidence chain across **retrieval → provenance → terminology → bounded reasoning → deterministic policy → verification → human review → durable recovery → independent evaluation**.
 
+**Expert Health Systems** is the umbrella specification for that chain. The public G0 audit and accepted G1 scope live in [programmes/expert-health-systems/](programmes/expert-health-systems/README.md). The first slice reuses CTKG, HIP, and later EvidenceOps. It does not create a new monorepo. G2 code has not started. Teaching only; not clinically validated.
+
 ## Portfolio map
 
 | Repository | Portfolio role | Capabilities demonstrated | Evidence boundary |

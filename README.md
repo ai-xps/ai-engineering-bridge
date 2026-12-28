@@ -12,6 +12,8 @@ The platform is a teaching retrieval service over fictional Northmere documents.
 
 The coordinated portfolio centres on EvidenceOps + HIP + CTKG, independently assured by the Agent Reliability Benchmark and complemented by the cross-platform LLM Inference Benchmark. Supporting projects remain separate and are not all presented as production-ready applications.
 
+**Expert Health Systems:** [programmes/expert-health-systems/README.md](programmes/expert-health-systems/README.md) is the public G0/G1 specification for the synthetic ACS teaching slice. It reuses the existing repositories. G2 code has not started. It is not clinically validated.
+
 Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md). Longer explanation: [EXPLAINER_QA.md](EXPLAINER_QA.md).
 
 ## Public repositories
