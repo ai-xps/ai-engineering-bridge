@@ -1,21 +1,85 @@
-# AI Engineering Bridge
+# AI-XPS portfolio map
 
-Segment 1 is the [Healthcare Intelligence Platform](https://github.com/ai-xps/healthcare-intel-platform). This repository is the map. It is not a second application.
+This repository is the public map of the AI-XPS teaching portfolio. It is **not** a second application.
 
-The platform is a teaching retrieval service over fictional Northmere documents. It is not clinically validated and it is not for patient care. Hand-verified claim paths sit beside the text baseline. A teaching evidence posterior is attached only when the request asks for it, and it does not change the quote.
+The work asks one engineering question:
 
-**Portfolio and career-review index:** [PORTFOLIO_CAPABILITY_MAP.md](PORTFOLIO_CAPABILITY_MAP.md) maps the AI-XPS repositories to the capabilities they demonstrate, the evidence reviewers can inspect, and the boundaries on CV claims. It is a dated navigation and positioning aid; repository code, raw results, tests and Git history remain authoritative.
+> How do we build AI systems that can use models and tools while remaining evidence-grounded, bounded, inspectable, recoverable, and accountable?
 
-**CV reviewer evidence map:** [CV_REVIEWER_EVIDENCE_MAP.md](CV_REVIEWER_EVIDENCE_MAP.md) links the strongest CV claims directly to flagship walkthroughs and explains how reviewers should distinguish implemented, tested, measured, CI-verified and deployed evidence.
+**Teaching systems only. Not clinically validated. Not for patient care. Not production-ready.**
 
-**Cursor execution prompt:** [CV_RECRUITER_EVIDENCE_REFINEMENT.md](prompts/CV_RECRUITER_EVIDENCE_REFINEMENT.md) defines the ordered evidence-led refinement across the CV and flagship repositories.
+## Start here
 
-The coordinated portfolio centres on EvidenceOps + HIP + CTKG, independently assured by the Agent Reliability Benchmark and complemented by the cross-platform LLM Inference Benchmark. Supporting projects remain separate and are not all presented as production-ready applications.
+| If you have | Open |
+| --- | --- |
+| 2 minutes | This page |
+| 10 minutes | One flagship [10-minute review](#flagship-repositories) |
+| 30 minutes | [PORTFOLIO_CAPABILITY_MAP.md](PORTFOLIO_CAPABILITY_MAP.md) |
+| A CV claim | [CV_REVIEWER_EVIDENCE_MAP.md](CV_REVIEWER_EVIDENCE_MAP.md) |
 
-**Expert Health Systems:** [programmes/expert-health-systems/README.md](programmes/expert-health-systems/README.md) is the public G0/G1 specification for the synthetic ACS teaching slice. It reuses the existing repositories. G2 code has not started. It is not clinically validated.
+Repository code, tests, raw results, and Git history remain authoritative. This map is a dated navigation aid.
 
-Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md). Longer explanation: [EXPLAINER_QA.md](EXPLAINER_QA.md).
+## How the pieces fit
 
-## Public repositories
+```mermaid
+flowchart LR
+  HIP[HIP retrieval and citations]
+  CTKG[CTKG terminology]
+  EO[EvidenceOps bounded review]
+  ARB[Agent reliability benchmark]
+  INF[Inference benchmark]
+  CSL[Claim support lab]
 
-The AI-XPS portfolio is synthetic/non-clinical teaching work unless a repository explicitly documents otherwise. Never infer clinical validation, patient-care suitability, a real AWS deployment, cross-hardware performance or model-backed reliability from project plans, code presence or mocked results alone.
+  HIP -->|POST /retrieve| EO
+  CTKG -->|POST /normalise| EO
+  ARB -->|separate scoreboards| EO
+  ARB -->|HIP MCP| HIP
+  CSL -.->|claim-to-passage evaluation| HIP
+  INF -.->|separate measurements| EO
+```
+
+Solid arrows are live contracts. Dashed arrows are related evaluation work. Scoreboards stay separate.
+
+## Flagship repositories
+
+| Repository | Role | 10-minute review | Public `main` on 30 Dec 2026 |
+| --- | --- | --- | --- |
+| [EvidenceOps](https://github.com/ai-xps/evidenceops) | Primary flagship. Bounded evidence review. | [Review](https://github.com/ai-xps/evidenceops/blob/main/docs/PORTFOLIO_REVIEW.md) | `10fbc2e` |
+| [Healthcare Intelligence Platform](https://github.com/ai-xps/healthcare-intel-platform) | Retrieval, citations, abstention. | [Review](https://github.com/ai-xps/healthcare-intel-platform/blob/main/docs/PORTFOLIO_REVIEW.md) | `34888f9` |
+| [Clinical Terminology KG](https://github.com/ai-xps/clinical-term-kg) | Synthetic terminology authority. | [Review](https://github.com/ai-xps/clinical-term-kg/blob/main/docs/PORTFOLIO_REVIEW.md) | `6d76fae` |
+| [Agent Reliability Benchmark](https://github.com/ai-xps/agent-reliability-benchmark) | Independent tool-use assurance. | [Review](https://github.com/ai-xps/agent-reliability-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) | `3ca6837` |
+| [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Local inference measurement. | [Review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) | `0a76297` |
+
+## Supporting repositories
+
+| Repository | Role | Current boundary |
+| --- | --- | --- |
+| [Claim Support Lab](https://github.com/ai-xps/claim-support-lab) | Does a cited passage support a claim? | Public `main` `e282e50`. Pipeline check only. Human agreement is not established. Track B preference is not conducted. |
+| [Model Adaptation Lab](https://github.com/ai-xps/model-adaptation-lab) | MLX QLoRA extraction study. | Public `main` `186f3d5`. Scaling work not started. |
+| [Fine-tune Model Lab](https://github.com/ai-xps/finetune-model-lab) | Answer / abstain / refuse policy study. | Public `main` `8f27aca`. Distinct from the adaptation lab. |
+| [AI / DS Learning](https://github.com/ai-xps/ai-ds-learning) | Learning notes and small labs. | Not a production AI product. |
+| [Predictive modelling / MLOps](https://github.com/ai-xps/predictivemodelling-mlops) | Deferred specification. | No model trained. |
+
+[Expert Health Systems](programmes/expert-health-systems/README.md) is the public G0/G1 specification for a synthetic ACS teaching slice. G2 code has not started.
+
+## What is evidenced, and what is not
+
+| Evidenced | Not evidenced |
+| --- | --- |
+| Local teaching services, tests, and published scoreboards | Clinical validation or patient-care use |
+| HIP `POST /retrieve` on public `main` | A live AWS deployment |
+| Separate offline, HIP MCP, and EvidenceOps HTTP reliability boards | A Hermes pass. Nous authentication remains blocked. |
+| Apple inference measurements | CUDA 30-run, ROCm, or vLLM results |
+| Claim-support pipeline checks against author drafts | Independent human labels or Track B preference |
+
+Native EvidenceOps A/B/C/D all scored 21/96. That null result stays labelled.
+
+## More routes
+
+- Owner rehearsal: [LEARNING_ROUTE.md](LEARNING_ROUTE.md)
+- Longer explanation: [EXPLAINER_QA.md](EXPLAINER_QA.md)
+- Capability detail: [PORTFOLIO_CAPABILITY_MAP.md](PORTFOLIO_CAPABILITY_MAP.md)
+
+The Gather community calendar, [comms_events_v1](https://github.com/ai-xps/comms_events_v1), is a separate product and is not part of this AI-engineering narrative.
+
+Never infer clinical validation, patient-care suitability, a real AWS deployment, cross-hardware performance, or model-backed reliability from project plans, code presence, or mocked results alone.
