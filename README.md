@@ -29,6 +29,7 @@ flowchart LR
   ARB[Agent reliability benchmark]
   INF[Inference benchmark]
   CSL[Claim support lab]
+  CNLP[Clinical NLP notes]
 
   HIP -->|POST /retrieve| EO
   CTKG -->|POST /normalise| EO
@@ -36,6 +37,7 @@ flowchart LR
   ARB -->|HIP MCP| HIP
   CSL -.->|claim-to-passage evaluation| HIP
   INF -.->|separate measurements| EO
+  CNLP -.->|later CTKG HTTP| CTKG
 ```
 
 Solid arrows are live contracts. Dashed arrows are related evaluation work. Scoreboards stay separate.
@@ -54,6 +56,7 @@ Solid arrows are live contracts. Dashed arrows are related evaluation work. Scor
 
 | Repository | Role | Current boundary |
 | --- | --- | --- |
+| [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | Synthetic human note extraction, offsets, assertion. | Public `main` after P0/P1. Rules baseline only. CTKG ranking, API, and review are not started. Not clinically validated. |
 | [Claim Support Lab](https://github.com/ai-xps/claim-support-lab) | Does a cited passage support a claim? | Public `main` `e282e50`. Pipeline check only. Human agreement is not established. Track B preference is not conducted. |
 | [Model Adaptation Lab](https://github.com/ai-xps/model-adaptation-lab) | MLX QLoRA extraction study. | Public `main` `186f3d5`. Scaling work not started. |
 | [Fine-tune Model Lab](https://github.com/ai-xps/finetune-model-lab) | Answer / abstain / refuse policy study. | Public `main` `8f27aca`. Distinct from the adaptation lab. |

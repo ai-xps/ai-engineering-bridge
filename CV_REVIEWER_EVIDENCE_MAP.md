@@ -9,6 +9,7 @@ This page connects the two-page AI Engineering CV to the public repositories tha
 - [EvidenceOps 10-minute review](https://github.com/ai-xps/evidenceops/blob/main/docs/PORTFOLIO_REVIEW.md)
 - [Healthcare Intelligence Platform 10-minute review](https://github.com/ai-xps/healthcare-intel-platform/blob/main/docs/PORTFOLIO_REVIEW.md)
 - [Clinical Terminology KG 10-minute review](https://github.com/ai-xps/clinical-term-kg/blob/main/docs/PORTFOLIO_REVIEW.md)
+- [Clinical NLP 10-minute review](https://github.com/ai-xps/clinical-nlp/blob/main/docs/PORTFOLIO_REVIEW.md)
 - [Agent Reliability Benchmark 10-minute review](https://github.com/ai-xps/agent-reliability-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md)
 - [LLM Inference Benchmark 10-minute review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md)
 - [Claim Support Lab 10-minute review](https://github.com/ai-xps/claim-support-lab/blob/main/docs/PORTFOLIO_REVIEW.md)
@@ -20,6 +21,7 @@ This page connects the two-page AI Engineering CV to the public repositories tha
 | Bounded AI orchestration and human review | [EvidenceOps](https://github.com/ai-xps/evidenceops) | Runtime architecture, typed tool gateway, deterministic policy and verification, review lifecycle, tests, demo, limitations. |
 | Hybrid RAG and evidence-grounded retrieval | [Healthcare Intelligence Platform](https://github.com/ai-xps/healthcare-intel-platform) | BM25/vector retrieval, fusion, provenance, citation, abstention, synthetic-data boundary. |
 | Knowledge representation and semantic normalisation | [Clinical Terminology KG](https://github.com/ai-xps/clinical-term-kg) | OWL/Turtle, SHACL, versioned imports, qualifier-aware normalisation, safety constraints. |
+| Synthetic clinical note extraction | [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | 100-note synthetic corpus, exact offsets, rules baseline, held-out scores. P0/P1 only. Not a finished production NLP service. |
 | Agent reliability and security evaluation | [Agent Reliability Benchmark](https://github.com/ai-xps/agent-reliability-benchmark) | Separate scoreboards, exact denominators, unsupported or blocked cases, permission and idempotency tests. |
 | Inference and performance engineering | [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Model, hardware, raw measurements, quantisation, memory, and platform limits. |
 | Claim-to-citation evaluation | [Claim Support Lab](https://github.com/ai-xps/claim-support-lab) | Unlabelled items, author-draft pipeline check, annotation tooling. Human agreement is not established. |
