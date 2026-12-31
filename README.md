@@ -56,7 +56,7 @@ Solid arrows are live contracts. Dashed arrows are related evaluation work. Scor
 
 | Repository | Role | Current boundary |
 | --- | --- | --- |
-| [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | Synthetic human note extraction, offsets, assertion. | Public `main` `e8a653f`. 1,000-note `notes-v1.0` corpus, rules, classical, hybrid, and synthetic terminology ranking are published. Production API and review are not started. Not clinically validated. |
+| [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | Synthetic human note extraction, offsets, assertion. | Public `main` `598b1fd`. 1,000-note `notes-v1.0` corpus plus frozen 400-note eval-v2 with intervals and failure examples. Track B unseen paraphrases score 0.0. Production API and review are not started. Not clinically validated. |
 | [Claim Support Lab](https://github.com/ai-xps/claim-support-lab) | Does a cited passage support a claim? | Public `main` `e282e50`. Pipeline check only. Human agreement is not established. Track B preference is not conducted. |
 | [Model Adaptation Lab](https://github.com/ai-xps/model-adaptation-lab) | MLX QLoRA extraction study. | Public `main` `186f3d5`. Scaling work not started. |
 | [Fine-tune Model Lab](https://github.com/ai-xps/finetune-model-lab) | Answer / abstain / refuse policy study. | Public `main` `8f27aca`. Distinct from the adaptation lab. |
