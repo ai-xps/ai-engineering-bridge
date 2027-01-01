@@ -50,7 +50,7 @@ Solid arrows are live contracts. Dashed arrows are related evaluation work. Scor
 | [Healthcare Intelligence Platform](https://github.com/ai-xps/healthcare-intel-platform) | Retrieval, citations, abstention. | [Review](https://github.com/ai-xps/healthcare-intel-platform/blob/main/docs/PORTFOLIO_REVIEW.md) | `34888f9` |
 | [Clinical Terminology KG](https://github.com/ai-xps/clinical-term-kg) | Synthetic terminology authority. | [Review](https://github.com/ai-xps/clinical-term-kg/blob/main/docs/PORTFOLIO_REVIEW.md) | `6d76fae` |
 | [Agent Reliability Benchmark](https://github.com/ai-xps/agent-reliability-benchmark) | Independent tool-use assurance. | [Review](https://github.com/ai-xps/agent-reliability-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) | `3ca6837` |
-| [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Local inference measurement. | [Review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) | `0a76297` |
+| [LLM Inference Benchmark](https://github.com/ai-xps/llm-inference-benchmark) | Local inference measurement. | [Review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) | `9d62a3d` |
 
 ## Supporting repositories
 
@@ -58,8 +58,8 @@ Solid arrows are live contracts. Dashed arrows are related evaluation work. Scor
 | --- | --- | --- |
 | [Clinical NLP](https://github.com/ai-xps/clinical-nlp) | Synthetic human note extraction, offsets and assertion. | [Live failure walkthrough](https://ai-xps.github.io/clinical-nlp/) and [local review lab](https://github.com/ai-xps/clinical-nlp/blob/main/docs/LOCAL_REVIEW.md). Adding Llama 3.2 3B produced 18 extra false positives without increasing recall. Not clinically validated. |
 | [Claim Support Lab](https://github.com/ai-xps/claim-support-lab) | Does a cited passage support a claim? | Public `main` `e282e50`. Pipeline check only. Human agreement is not established. Track B preference is not conducted. |
-| [Model Adaptation Lab](https://github.com/ai-xps/model-adaptation-lab) | MLX QLoRA extraction study. | Public `main` `186f3d5`. Scaling work not started. |
-| [Fine-tune Model Lab](https://github.com/ai-xps/finetune-model-lab) | Answer / abstain / refuse policy study. | Public `main` `8f27aca`. Distinct from the adaptation lab. |
+| [Model Adaptation Lab](https://github.com/ai-xps/model-adaptation-lab) | MLX QLoRA extraction study. | Public `main` `51aad2d`. Published adapted metrics remain MLX. A labelled CUDA track is reported separately. Scaling work not started. |
+| [Fine-tune Model Lab](https://github.com/ai-xps/finetune-model-lab) | Answer / abstain / refuse policy study. | Public `main` `fd668de`. Distinct from the adaptation lab. |
 | [AI / DS Learning](https://github.com/ai-xps/ai-ds-learning) | Learning notes and small labs. | Not a production AI product. |
 | [Predictive modelling / MLOps](https://github.com/ai-xps/predictivemodelling-mlops) | Deferred specification. | No model trained. |
 
@@ -72,7 +72,7 @@ Solid arrows are live contracts. Dashed arrows are related evaluation work. Scor
 | Local teaching services, tests, and published scoreboards | Clinical validation or patient-care use |
 | HIP `POST /retrieve` on public `main` | A live AWS deployment |
 | Separate offline, HIP MCP, and EvidenceOps HTTP reliability boards | A Hermes pass. Nous authentication remains blocked. |
-| Apple inference measurements | CUDA 30-run, ROCm, or vLLM results |
+| Apple inference measurements, plus RTX 5060 8 GB CUDA 30-run NF4/INT8 cells | Qwen3-8B BF16 CUDA, ROCm, or vLLM results |
 | Claim-support pipeline checks against author drafts | Independent human labels or Track B preference |
 
 Native EvidenceOps A/B/C/D all scored 21/96. That null result stays labelled.

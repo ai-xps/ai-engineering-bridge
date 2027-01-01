@@ -46,7 +46,7 @@ The application CV links directly to these project repositories:
 - **Healthcare Intelligence Platform:** [repository](https://github.com/ai-xps/healthcare-intel-platform) · [10-minute review](https://github.com/ai-xps/healthcare-intel-platform/blob/main/docs/PORTFOLIO_REVIEW.md) · public `main` `34888f9`
 - **Clinical Terminology Knowledge Graph:** [repository](https://github.com/ai-xps/clinical-term-kg) · [10-minute review](https://github.com/ai-xps/clinical-term-kg/blob/main/docs/PORTFOLIO_REVIEW.md) · public `main` `6d76fae`
 - **Agent Reliability Benchmark:** [repository](https://github.com/ai-xps/agent-reliability-benchmark) · [10-minute review](https://github.com/ai-xps/agent-reliability-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) · public `main` `3ca6837`
-- **LLM Inference Benchmark:** [repository](https://github.com/ai-xps/llm-inference-benchmark) · [10-minute review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) · public `main` `0a76297`
+- **LLM Inference Benchmark:** [repository](https://github.com/ai-xps/llm-inference-benchmark) · [10-minute review](https://github.com/ai-xps/llm-inference-benchmark/blob/main/docs/PORTFOLIO_REVIEW.md) · public `main` `9d62a3d`
 
 EvidenceOps should be reviewed as a bounded workflow: API and task lifecycle → deterministic supervisor → bounded specialist roles → typed deny-by-default gateway → HIP/CTKG adapters → deterministic policy and verification → durable human review and recovery.
 
